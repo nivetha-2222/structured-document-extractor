@@ -5,6 +5,7 @@ Extracts defined fields from invoice documents (`.txt`, `.pdf`, `.png`, `.jpg`, 
 ## Live App
 
 - **Streamlit Dashboard:** https://structured-document-extractor.streamlit.app/
+- **FastAPI Backend:** https://structured-document-extractor-api.onrender.com (Swagger UI: https://structured-document-extractor-api.onrender.com/docs)
 
 ## Project Structure
 
