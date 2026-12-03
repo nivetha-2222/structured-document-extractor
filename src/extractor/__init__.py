@@ -1,0 +1,1 @@
+"""Structured Document Extractor package."""

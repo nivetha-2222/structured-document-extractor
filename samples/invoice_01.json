@@ -1,0 +1,32 @@
+{
+  "invoice_number": "INV-2026-0042",
+  "issue_date": "2026-11-15",
+  "due_date": null,
+  "is_paid": false,
+  "currency": "USD",
+  "vendor": {
+    "name": "ACME OFFICE SUPPLIES INC.",
+    "address": "120 Market Street, Suite 400, Austin, TX 78701"
+  },
+  "customer_name": "Northstar Analytics LLC",
+  "line_items": [
+    {
+      "description": "Ergonomic Desk Chair",
+      "quantity": 2,
+      "unit_price": 249.5,
+      "amount": 499.0
+    },
+    {
+      "description": "USB-C Docking Station",
+      "quantity": 1,
+      "unit_price": 129.0,
+      "amount": 129.0
+    }
+  ],
+  "subtotal": 628.0,
+  "tax": 51.81,
+  "total": 679.81,
+  "missing_fields": [
+    "due_date"
+  ]
+}

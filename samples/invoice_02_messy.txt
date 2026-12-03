@@ -1,0 +1,19 @@
+BLUEWAVE CONSULTING LLC
+742 Evergreen Terrace, Chicago, IL 60601
+
+INVOICE
+Invoice Number:
+Issue Date: 11/20/2026
+Due Date: TBD
+Status: PAID
+
+Bill To: Summit Retail Group
+
+Items:
+1. Architecture Review | Qty: 1 | Unit Price: $1,200.00 | Amount: $1,200.00
+2. Load Testing | Qty: 2 | Unit Price: $150.00 | Amount: $300.00
+
+Subtotal: $1,500.00
+Tax: $120.00
+Total: $1,999.00
+Currency: usd

@@ -1,0 +1,20 @@
+ACME OFFICE SUPPLIES INC.
+120 Market Street, Suite 400
+Austin, TX 78701
+
+INVOICE
+Invoice Number: INV-2026-0042
+Issue Date: 2026-11-15
+Due Date:
+Status: UNPAID
+
+Bill To: Northstar Analytics LLC
+
+Items:
+1. Ergonomic Desk Chair | Qty: 2 | Unit Price: $249.50 | Amount: $499.00
+2. USB-C Docking Station | Qty: 1 | Unit Price: $129.00 | Amount: $129.00
+
+Subtotal: $628.00
+Tax (8.25%): $51.81
+Total: $679.81
+Currency: USD
