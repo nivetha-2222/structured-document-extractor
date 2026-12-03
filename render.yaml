@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: structured-document-extractor-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true

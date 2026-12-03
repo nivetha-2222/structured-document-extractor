@@ -36,3 +36,8 @@ Run the automated test suite:
 ```powershell
 .\.venv\Scripts\pytest.exe -v
 ```
+
+## Deployment
+
+- **Streamlit Dashboard (Streamlit Community Cloud):** Deploys `app.py` directly from `main` using `requirements.txt` and `packages.txt`.
+- **FastAPI Backend (Render / Docker):** Configured with `Dockerfile` and `render.yaml` (`GET /health` health check, Swagger UI at `/docs`). On Render, choose **New + → Blueprint** and connect this GitHub repository.
