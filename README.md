@@ -2,6 +2,10 @@
 
 Extracts defined fields from invoice documents (`.txt`, `.pdf`, `.png`, `.jpg`, `.webp`) and returns Pydantic-validated JSON through both a **Streamlit dashboard** and a **FastAPI backend**, verified with **Pytest**.
 
+## Live App
+
+- **Streamlit Dashboard:** https://structured-document-extractor.streamlit.app/
+
 ## Project Structure
 
 - `app.py` — Streamlit dashboard for uploading invoices (TXT, PDF, images) and downloading validated JSON
